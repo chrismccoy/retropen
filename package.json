@@ -1,0 +1,13 @@
+{
+  "name": "retropen",
+  "version": "1.0.0",
+  "description": "Retropen WordPress theme",
+  "private": true,
+  "scripts": {
+    "build": "npx tailwindcss -i ./assets/tailwind/theme.css -o ./assets/css/theme.css --minify",
+    "watch": "npx tailwindcss -i ./assets/tailwind/theme.css -o ./assets/css/theme.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
